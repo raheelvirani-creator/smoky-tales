@@ -1,0 +1,19 @@
+# One-click hosting on Render. The disk keeps products, photos and orders between restarts.
+services:
+  - type: web
+    name: smoky-tales
+    runtime: node
+    plan: starter
+    buildCommand: "true"
+    startCommand: npm start
+    healthCheckPath: /healthz
+    disk: { name: data, mountPath: /var/data, sizeGB: 1 }
+    envVars:
+      - { key: NODE_VERSION, value: "22" }
+      - { key: DATA_DIR, value: /var/data }
+      - { key: TRUST_PROXY, value: "1" }
+      - { key: APP_SECRET, generateValue: true }
+      - { key: ADMIN_PASSWORD, sync: false }
+      - { key: SQUARE_ENV, value: sandbox }
+      - { key: SQUARE_APP_ID, sync: false }
+      - { key: SQUARE_APP_SECRET, sync: false }

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="demo">
+<head>
+<meta charset="utf-8">
+<title>Smoky Tales shop app</title>
+<meta name="claude:search" content="A working prototype of a mobile ordering app for a smoke shop called Smoky Tales, in black, yellow and orange with the shop logo. Shoppers browse products by category, fill a bag and reserve or pay for pickup. An admin section adds products with photos, runs specials, imports a spreadsheet, manages orders and connects Square. Similar to a fast-food ordering app, online store or point of sale.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-180.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="top"></header>
+<main id="view" tabindex="-1"><p class="wait">Opening the shop…</p></main>
+<nav id="tabs" aria-label="Main"></nav>
+<div id="gate" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="core.js"></script>
+<script src="seed.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
